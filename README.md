@@ -100,9 +100,10 @@ Fitur tambahan yang direncanakan:
 📄 Export dokumen PDF resmi adat
 
 👤 Kontributor
-
 Dikembangkan oleh:
+
 Aldi Kurniawan
+
 📧 Email: aldoykurniawan@gmail.com
 
 💼 GitHub: https://github.com/aldikurniawan2005
